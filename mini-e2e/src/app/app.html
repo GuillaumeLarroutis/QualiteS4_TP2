@@ -1,8 +1,8 @@
 <h1>{{title}}</h1>
 
 <div>
-  Points : <span>{{points}}</span>
+  Points : <span id="compteur">{{points}}</span>
 </div>
 
-<button (click)="onPlus()"> Plus 1</button>
-<button (click)="onReset()"> reset</button>
+<button (click)="onPlus()" id="oneUp"> Plus 1</button>
+<button (click)="onReset()" id="reset"> reset</button>
